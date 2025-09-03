@@ -1,3 +1,5 @@
+This patch comes from the problem I mentioned in the Odoo issue: https://github.com/odoo/odoo/issues/125037
+
 Disclaimer
 
 This code was extracted from a personal module that included additional functionalities.
